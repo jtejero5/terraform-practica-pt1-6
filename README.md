@@ -31,6 +31,6 @@ Internet Gateway y NAT Gateway
 
 - terraform init
 
-- terraform plan 
+- terraform plan -var="allowed_ip=Tu ip publica/32"
 
-- terraform apply
+- terraform apply -auto-approve -var="allowed_ip=tu ip publica/32"
