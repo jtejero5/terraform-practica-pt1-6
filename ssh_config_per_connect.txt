@@ -1,0 +1,18 @@
+Host bastion
+  HostName 52.204.107.32
+  User ec2-user
+  IdentityFile ./bastion.pem
+  IdentitiesOnly yes
+
+Host private-1
+  HostName 10.0.2.73
+  User ec2-user
+  IdentityFile ./private-1.pem
+  IdentitiesOnly yes
+  ProxyJump bastion
+Host private-2
+  HostName 10.0.3.186
+  User ec2-user
+  IdentityFile ./private-2.pem
+  IdentitiesOnly yes
+  ProxyJump bastion
